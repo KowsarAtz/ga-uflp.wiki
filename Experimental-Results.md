@@ -14,7 +14,7 @@
 - Operating System: Debian GNU/Linux 10
 - Architecture: x86_64
 - Processor: Intel(R) Core(TM) i7-3610QM CPU @ 2.30GHz
-- 8GiB SODIMM DDR3 Synchronous 1600 MHz (0.6 ns)
+- Memory: 8GiB SODIMM DDR3 Synchronous 1600 MHz (0.6 ns)
 
 
 ## Results
