@@ -16,7 +16,14 @@ Subject to:
 
 Where:
 
-- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/4.svg) is the set of candidate sites for facility locations
-- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/6.svg) is the set of customers.
-- Each facility has a fixed cost of ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/5.svg).
-- 
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/4.svg)
+
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/5.svg)
+
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/6.svg)
+
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/7.svg)
+
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/8.svg)
+
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/9.svg)
