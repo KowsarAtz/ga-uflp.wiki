@@ -10,6 +10,4 @@ After producing each new individual, for every customer a link that has the mini
 
 Subject to:
 
-![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/2.png)
-
 ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/3.png)
