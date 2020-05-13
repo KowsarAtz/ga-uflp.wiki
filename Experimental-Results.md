@@ -6,6 +6,13 @@
 | cap111-114, cap121-124, cap131-134  | 12                  | 50 * 50    |
 | capa, capb, capc                    | 3                   | 100 * 1000 |
 
+
+## Computer Environment
+- Operating System: Debian GNU/Linux 10
+- Architecture: x86_64
+- Processor: Intel(R) Core(TM) i7-3610QM CPU @ 2.30GHz
+- 8GiB SODIMM DDR3 Synchronous 1600 MHz (0.6 ns)
+
 ## Results
 ### Columns Description
 - _**instance**_: name of the dataset instance from ORLIB benchmark.
