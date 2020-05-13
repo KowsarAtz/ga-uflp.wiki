@@ -1,4 +1,5 @@
 ## Test Cases
+
 | instance group                      | number of instances | dimension  |
 | ----------------------------------- | ------------------- | ---------- |
 | cap41-44, cap51, cap61-64, cap71-74 | 13                  | 16 * 50    |
@@ -7,13 +8,17 @@
 | capa, capb, capc                    | 3                   | 100 * 1000 |
 
 
+
 ## Computer Environment
+
 - Operating System: Debian GNU/Linux 10
 - Architecture: x86_64
 - Processor: Intel(R) Core(TM) i7-3610QM CPU @ 2.30GHz
 - 8GiB SODIMM DDR3 Synchronous 1600 MHz (0.6 ns)
 
+
 ## Results
+
 ### Columns Description
 - _**instance**_: name of the dataset instance from ORLIB benchmark.
 - _**dimension**_:  size of the instance; e.g. 16 * 50 means 16 candidate sites for facility locations and a total number of 50 customers.
