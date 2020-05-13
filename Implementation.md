@@ -10,4 +10,13 @@ After producing each new individual, for every customer a link that has the mini
 
 Subject to:
 
-![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/3.png)
+![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/2.png)
+
+![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/4.png)
+
+Where:
+
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/5.png) is the set of candidate sites for facility locations
+- ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/6.png) is the set of customers.
+- Each facility has a fixed cost of ![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/7.png).
+- 
