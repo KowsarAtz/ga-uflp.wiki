@@ -4,4 +4,4 @@ For representing each individual/solution in the population, a binary string of 
 
 ## Individual Evaluation
 
-After producing each new individual, the associated cost is calculated as follows:
+After producing each new individual, for every customer a link that has the minimum cost is made to an established facility and the associated cost is calculated as follows:
