@@ -6,4 +6,10 @@ For representing each individual/solution in the population, a binary string of 
 
 After producing each new individual, for every customer a link that has the minimum cost is made to an established facility and the associated cost is calculated as follows:
 
-![](https://github.com/KowsarAtz/ga-uflp/raw/KraticaGA-SPLP/formulationImages/2.png)
+![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/1.png)
+
+Subject to:
+
+![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/2.png)
+
+![](https://github.com/KowsarAtz/ga-uflp/blob/KraticaGA-SPLP/formulationImages/3.png)
