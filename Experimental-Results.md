@@ -6,6 +6,7 @@
 | cap111-114, cap121-124, cap131-134  | 12                  | 50 * 50    |
 | capa, capb, capc                    | 3                   | 100 * 1000 |
 
+## Results
 ### Columns Description
 - _**instance**_: name of the dataset instance from ORLIB benchmark.
 - _**dimension**_:  size of the instance; e.g. 16 * 50 means 16 candidate sites for facility locations and a total number of 50 customers.
